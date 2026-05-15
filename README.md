@@ -201,4 +201,4 @@ Feel free to customize colors, fonts, content, and layout to match your brand!
 
 ---
 
-**Made with ❤️ from Figma Design**
+Created by Chethan Nazre S
