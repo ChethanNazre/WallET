@@ -1,0 +1,29 @@
+/* =========================================
+   App Layout
+   ========================================= */
+
+.app {
+  width: 100%;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+/* Ensure all sections have proper spacing */
+section {
+  position: relative;
+  z-index: 1;
+}
+
+/* Utility classes */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+}
